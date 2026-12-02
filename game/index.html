@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA DRIFT — a neon harvest shooter</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #050516;
+    min-height: 100%;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: monospace, monospace;
+    color: #cfe0ff;
+  }
+  #game {
+    display: block;
+    width: 960px;
+    height: 640px;
+    max-width: 96vw;
+    max-height: 86vh;
+    background: #070818;
+    border: 1px solid #26306b;
+    box-shadow: 0 0 48px rgba(79, 216, 255, 0.18), 0 0 120px rgba(255, 79, 216, 0.10);
+  }
+  #hint {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #8ea2d8;
+    text-align: center;
+  }
+  #mute-state { color: #ffe66d; }
+  #selftest { display: none; }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="640"></canvas>
+<div id="hint">ARROWS / A D steer &nbsp;·&nbsp; SPACE or mouse hold fires &nbsp;·&nbsp; ENTER launch &nbsp;·&nbsp; R retry &nbsp;·&nbsp; P pause &nbsp;·&nbsp; <span id="mute-state">SOUND ON (M)</span></div>
+<pre id="selftest"></pre>
+<script type="module" src="./src/boot.js"></script>
+</body>
+</html>
